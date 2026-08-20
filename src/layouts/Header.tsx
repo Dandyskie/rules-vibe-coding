@@ -1,4 +1,4 @@
-import { Sparkles, Menu } from "lucide-react";
+import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 
 export function Header({ onMenuClick }: { onMenuClick?: () => void }) {
